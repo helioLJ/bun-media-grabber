@@ -82,6 +82,10 @@ bun run src/cli.ts --dry-run https://www.youtube.com/watch?v=dQw4w9WgXcQ
 
 ## Running Tests
 
+<p align="center">
+  <img src="assets/bun-tests.gif" alt="Bun Media Grabber Tests" width="600"/>
+</p>
+
 ### Unit + Integration (E2E)
 
 ```bash
